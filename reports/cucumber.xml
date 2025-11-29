@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="41.974" tests="3" skipped="0" failures="1" errors="0" timestamp="2025-11-28T10:55:48.770543800Z">
+<testcase classname="Login Functionalities" name="To verifiey that user should login using registered email and password" time="16.02">
+<system-out><![CDATA[
+Given user had opened the browser and launched the application and login....passed
+When user entered the valid email...........................................passed
+And user entered the valid password.........................................passed
+And user clicked the login button...........................................passed
+Then user should be in loggedin page........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Registration Functionalities" name="To verifiey registration functionality by entering valid credentiols" time="9.496">
+<failure type="java.lang.AssertionError" message="expected [Your Account Has Been Created!] but found [Register Account]">
+<![CDATA[java.lang.AssertionError: expected [Your Account Has Been Created!] but found [Register Account]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at step_defination_penta.TC_RF_001.user_should_be_registred(TC_RF_001.java:80)
+	at ✽.user should be registred(file:///C:/Users/Prashanth/Documents/workspace-spring-tools-for-eclipse-4.32.2.RELEASE/Pentalife/Features_Penta/Registration.feature:14)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user had opened the browser and launched the application..............passed
+When user enters vaild firstname............................................passed
+And user enters valid lastname..............................................passed
+And user enters valid email.................................................passed
+And user enters valid telephonenumber.......................................passed
+And user enters valid password..............................................passed
+And user enters confirm password............................................passed
+And user clicks on radiobutton..............................................passed
+And user clicks on private policy checkbox..................................passed
+And user clicks on conformation button......................................passed
+Then user should be registred...............................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Search Functionality" name="Verify search functionality" time="16.098">
+<system-out><![CDATA[
+Given User has logged in....................................................passed
+When user logsin............................................................passed
+When User enters a valid product name in the search box.....................passed
+And User clicks on search button............................................passed
+Then User should see the searched product displayed.........................passed
+]]></system-out>
+</testcase>
+</testsuite>
